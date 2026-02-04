@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center; 
+    margin: 0; 
+    background-color: #FADADD; 
+    overflow-x: hidden; /* Buton büyüdüğünde sayfa kaymasın */
+}
+
+#container {
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center; 
+    min-height: 100vh;
+    padding: 20px;
+}
+
+#image-container img {
+    max-width: 300px;
+    height: auto;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+#question {
+    font-family: 'Sacramento', cursive;
+    font-size: 52px;
+}
+
+#options {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 25px;
+    font-family: 'Sacramento', cursive; 
+    background-color: #FB607F; 
+    color: white; 
+    border: none; 
+    border-radius: 15px;
+    cursor: pointer; 
+    transition: all 0.3s ease; /* Büyüme ve kaybolma efekti için */
+    white-space: nowrap;
+}
+
+#yes-button {
+    font-size: 26px;
+    z-index: 999; /* Her zaman en üstte kalsın */
+}
+
+#no-button {
+    font-size: 20px;
+}
+
+#next-page-button {
+    margin-top: 30px;
+}
+
+.letter-box {
+    background-color: white;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    max-width: 600px;
+    margin: 0 auto;
+    font-family: 'Sacramento', cursive;
+    font-size: 28px;
+    line-height: 1.6;
+    color: #FB607F;
+    border: 2px dashed #FB607F;
+}
